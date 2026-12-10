@@ -1,0 +1,191 @@
+﻿ID_Venda,Data_Venda,Produto,Categoria,Quantidade,Preco_Unitario,Cliente,Cidade,Vendedor,Observacoes,Valor_Total,Comissao,Classificacao_Venda,Classificacao_Quantidade,Ano,Mes,Dia,Trimestre,Dia_Semana,Ano_Mes,Nome_Mes
+1096,2025-02-14,Rato Sem Fios,Não identificada,1,24.9,André Lopes,Não Identificada,Paulo Tavares,Entrega rápida,24.9,1.245,Baixo valor,Pequena,2025,2,14,1,Sexta-feira,2025-02,Fevereiro
+1016,2025-05-19,Teclado Mecânico,Acessórios,8,79.99,Diogo Sousa,Viseu,Paulo Tavares,Envio expresso,639.92,31.996,Valor médio,Grande,2025,5,19,2,Segunda-feira,2025-05,Maio
+1031,2025-03-10,Teclado Mecânico,Acessórios,1,79.99,Gonçalo Ribeiro,Setúbal,Helena Rocha,Envio expresso,79.99,3.9995,Baixo valor,Pequena,2025,3,10,1,Segunda-feira,2025-03,Março
+1159,2025-03-25,Cabo HDMI 2m,Acessórios,5,12.5,Joana Teixeira,Setúbal,Carlos Mendes,Fatura com NIF,62.5,3.125,Baixo valor,Média,2025,3,25,1,Terça-feira,2025-03,Março
+1129,2025-02-05,Portátil Pro 15,Informática,3,1150.0,Patrícia Vieira,Setúbal,Carlos Mendes,Embalagem oferta,3450.0,172.5,Valor muito elevado,Média,2025,2,5,1,Quarta-feira,2025-02,Fevereiro
+1116,2025-01-18,Webcam Full HD,Acessórios,5,45.0,Não identificado,Não Identificada,Paulo Tavares,Embalagem oferta,225.0,11.25,Baixo valor,Média,2025,1,18,1,Sábado,2025-01,Janeiro
+1070,2025-02-11,Secretária Elevatória,Mobiliário,7,390.0,Patrícia Vieira,Setúbal,Rita Neves,Sem observações,2730.0,136.5,Valor muito elevado,Grande,2025,2,11,1,Terça-feira,2025-02,Fevereiro
+1171,2025-02-17,Cabo HDMI 2m,Acessórios,5,12.5,Não identificado,Lisboa,Rita Neves,Sem observações,62.5,3.125,Baixo valor,Média,2025,2,17,1,Segunda-feira,2025-02,Fevereiro
+1175,2025-05-27,Portátil Pro 15,Informática,4,1150.0,João Santos,Setúbal,Paulo Tavares,Cliente habitual,4600.0,230.0,Valor muito elevado,Média,2025,5,27,2,Terça-feira,2025-05,Maio
+1046,2025-04-30,Cabo HDMI 2m,Acessórios,1,12.5,Carolina Marques,Porto,Rita Neves,Pagamento por MBWay,12.5,0.625,Baixo valor,Pequena,2025,4,30,2,Quarta-feira,2025-04,Abril
+1067,2025-04-23,Rato Sem Fios,Acessórios,7,24.9,Inês Fernandes,Setúbal,Paulo Tavares,Sem observações,174.29999999999998,8.715,Baixo valor,Grande,2025,4,23,2,Quarta-feira,2025-04,Abril
+1183,2025-01-01,Não identificado,Acessórios,7,35.5,Nuno Carvalho,Coimbra,Helena Rocha,Cliente habitual,248.5,12.425,Baixo valor,Grande,2025,1,1,1,Quarta-feira,2025-01,Janeiro
+1166,2025-03-30,Hub USB-C 7-em-1,Acessórios,5,35.5,Daniela Nunes,Setúbal,Helena Rocha,Desconto aplicado,177.5,8.875,Baixo valor,Média,2025,3,30,1,Domingo,2025-03,Março
+1079,2025-05-01,Hub USB-C 7-em-1,Acessórios,7,35.5,Sara Correia,Aveiro,Rita Neves,Fatura com NIF,248.5,12.425,Baixo valor,Grande,2025,5,1,2,Quinta-feira,2025-05,Maio
+1187,2025-06-10,Smartphone X12,Telemóveis,6,699.0,Sara Correia,Aveiro,Paulo Tavares,Envio expresso,4194.0,209.70000000000002,Valor muito elevado,Média,2025,6,10,2,Terça-feira,2025-06,Junho
+1178,2025-05-25,Rato Sem Fios,Acessórios,4,24.9,Joana Teixeira,Braga,Helena Rocha,Sem observações,99.6,4.98,Baixo valor,Média,2025,5,25,2,Domingo,2025-05,Maio
+1057,2025-01-05,Rato Sem Fios,Acessórios,4,24.9,Miguel Gonçalves,Aveiro,Rita Neves,Sem observações,99.6,4.98,Baixo valor,Média,2025,1,5,1,Domingo,2025-01,Janeiro
+1153,2025-02-01,Cadeira Ergonómica,Mobiliário,1,210.0,Miguel Gonçalves,Viseu,Sérgio Monteiro,Fatura com NIF,210.0,10.5,Baixo valor,Pequena,2025,2,1,1,Sábado,2025-02,Fevereiro
+1083,2025-03-01,Webcam Full HD,Acessórios,1,45.0,Catarina Almeida,Braga,Paulo Tavares,Envio expresso,45.0,2.25,Baixo valor,Pequena,2025,3,1,1,Sábado,2025-03,Março
+1069,2025-05-13,Smartphone X12,Telemóveis,7,699.0,Sara Correia,Lisboa,Paulo Tavares,Cliente habitual,4893.0,244.65,Valor muito elevado,Grande,2025,5,13,2,Terça-feira,2025-05,Maio
+1125,2025-04-05,Smartphone X12,Telemóveis,8,699.0,Patrícia Vieira,Viseu,Helena Rocha,Desconto aplicado,5592.0,279.6,Valor muito elevado,Grande,2025,4,5,2,Sábado,2025-04,Abril
+1017,2025-04-16,Webcam Full HD,Não identificada,2,45.0,João Santos,Aveiro,Helena Rocha,Desconto aplicado,90.0,4.5,Baixo valor,Pequena,2025,4,16,2,Quarta-feira,2025-04,Abril
+1149,2025-06-14,Teclado Mecânico,Acessórios,3,79.99,Ricardo Mendes,Aveiro,Carlos Mendes,Cliente habitual,239.96999999999997,11.9985,Baixo valor,Média,2025,6,14,2,Sábado,2025-06,Junho
+1094,2025-06-19,Monitor 27'' 4K,Informática,1,349.5,João Santos,Coimbra,Helena Rocha,Cliente habitual,349.5,17.475,Baixo valor,Pequena,2025,6,19,2,Quinta-feira,2025-06,Junho
+1066,2025-01-30,Disco Externo SSD 1TB,Armazenamento,5,95.0,Sofia Pereira,Braga,Sérgio Monteiro,Embalagem oferta,475.0,23.75,Baixo valor,Média,2025,1,30,1,Quinta-feira,2025-01,Janeiro
+1061,2025-04-23,Secretária Elevatória,Não identificada,8,390.0,Pedro Costa,Viseu,Carlos Mendes,Pagamento por MBWay,3120.0,156.0,Valor muito elevado,Grande,2025,4,23,2,Quarta-feira,2025-04,Abril
+1085,2025-06-18,Auscultadores Noise Cancelling,Áudio,1,159.0,Bruno Moreira,Faro,Paulo Tavares,Desconto aplicado,159.0,7.95,Baixo valor,Pequena,2025,6,18,2,Quarta-feira,2025-06,Junho
+1068,2025-03-06,Portátil Pro 15,Informática,1,1150.0,Patrícia Vieira,Faro,Helena Rocha,Sem observações,1150.0,57.5,Valor elevado,Pequena,2025,3,6,1,Quinta-feira,2025-03,Março
+1126,2025-06-04,Teclado Mecânico,Não identificada,8,79.99,André Lopes,Lisboa,Carlos Mendes,Embalagem oferta,639.92,31.996,Valor médio,Grande,2025,6,4,2,Quarta-feira,2025-06,Junho
+1133,2025-01-06,Auscultadores Noise Cancelling,Não identificada,7,159.0,André Lopes,Porto,Carlos Mendes,Sem observações,1113.0,55.650000000000006,Valor elevado,Grande,2025,1,6,1,Segunda-feira,2025-01,Janeiro
+1010,2025-01-03,Smartphone X12,Telemóveis,5,699.0,Patrícia Vieira,Lisboa,Paulo Tavares,Sem observações,3495.0,174.75,Valor muito elevado,Média,2025,1,3,1,Sexta-feira,2025-01,Janeiro
+1019,2025-01-24,Cabo HDMI 2m,Acessórios,7,12.5,Gonçalo Ribeiro,Viseu,Carlos Mendes,Envio expresso,87.5,4.375,Baixo valor,Grande,2025,1,24,1,Sexta-feira,2025-01,Janeiro
+1056,2025-01-03,Disco Externo SSD 1TB,Armazenamento,7,95.0,Gonçalo Ribeiro,Coimbra,Rita Neves,Sem observações,665.0,33.25,Valor médio,Grande,2025,1,3,1,Sexta-feira,2025-01,Janeiro
+1076,2025-04-25,Disco Externo SSD 1TB,Armazenamento,7,95.0,Catarina Almeida,Coimbra,Rita Neves,Desconto aplicado,665.0,33.25,Valor médio,Grande,2025,4,25,2,Sexta-feira,2025-04,Abril
+1151,2025-05-04,Monitor 27'' 4K,Informática,5,349.5,Catarina Almeida,Porto,Helena Rocha,Fatura com NIF,1747.5,87.375,Valor elevado,Média,2025,5,4,2,Domingo,2025-05,Maio
+1105,2025-06-09,Impressora Multifunções,Periféricos,5,129.9,Ana Silva,Faro,Helena Rocha,Pagamento por MBWay,649.5,32.475,Valor médio,Média,2025,6,9,2,Segunda-feira,2025-06,Junho
+1136,2025-06-15,Monitor 27'' 4K,Informática,1,349.5,Sara Correia,Lisboa,Rita Neves,Sem observações,349.5,17.475,Baixo valor,Pequena,2025,6,15,2,Domingo,2025-06,Junho
+1138,2025-06-04,Coluna Bluetooth,Áudio,2,55.0,Maria Oliveira,Faro,Helena Rocha,Sem observações,110.0,5.5,Baixo valor,Pequena,2025,6,4,2,Quarta-feira,2025-06,Junho
+1165,2025-06-30,Monitor 27'' 4K,Informática,8,349.5,André Lopes,Faro,Rita Neves,Envio expresso,2796.0,139.8,Valor muito elevado,Grande,2025,6,30,2,Segunda-feira,2025-06,Junho
+1077,2025-04-16,Portátil Pro 15,Informática,7,1150.0,Carolina Marques,Não Identificada,Sérgio Monteiro,Sem observações,8050.0,402.5,Valor muito elevado,Grande,2025,4,16,2,Quarta-feira,2025-04,Abril
+1080,2025-06-10,Tablet Air 10,Telemóveis,1,420.0,Não identificado,Faro,Rita Neves,Cliente habitual,420.0,21.0,Baixo valor,Pequena,2025,6,10,2,Terça-feira,2025-06,Junho
+1039,2025-05-02,Impressora Multifunções,Periféricos,7,129.9,Sara Correia,Viseu,Carlos Mendes,Cliente habitual,909.3000000000001,45.465,Valor médio,Grande,2025,5,2,2,Sexta-feira,2025-05,Maio
+1025,2025-03-14,Teclado Mecânico,Acessórios,5,79.99,Bruno Moreira,Porto,Carlos Mendes,Pagamento por MBWay,399.95,19.997500000000002,Baixo valor,Média,2025,3,14,1,Sexta-feira,2025-03,Março
+1123,2025-01-20,Cadeira Ergonómica,Mobiliário,1,210.0,Ricardo Mendes,Braga,Helena Rocha,Sem observações,210.0,10.5,Baixo valor,Pequena,2025,1,20,1,Segunda-feira,2025-01,Janeiro
+1030,2025-06-08,Tablet Air 10,Telemóveis,3,420.0,Tiago Rodrigues,Porto,Rita Neves,Desconto aplicado,1260.0,63.0,Valor elevado,Média,2025,6,8,2,Domingo,2025-06,Junho
+1020,2025-03-09,Cabo HDMI 2m,Acessórios,7,12.5,Daniela Nunes,Setúbal,Carlos Mendes,Sem observações,87.5,4.375,Baixo valor,Grande,2025,3,9,1,Domingo,2025-03,Março
+1144,2025-01-17,Disco Externo SSD 1TB,Armazenamento,3,95.0,Daniela Nunes,Braga,Carlos Mendes,Desconto aplicado,285.0,14.25,Baixo valor,Média,2025,1,17,1,Sexta-feira,2025-01,Janeiro
+1087,2025-01-24,Cabo HDMI 2m,Acessórios,3,12.5,Beatriz Martins,Aveiro,Helena Rocha,Embalagem oferta,37.5,1.875,Baixo valor,Média,2025,1,24,1,Sexta-feira,2025-01,Janeiro
+1115,2025-06-10,Webcam Full HD,Acessórios,8,45.0,Ricardo Mendes,Aveiro,Helena Rocha,Sem observações,360.0,18.0,Baixo valor,Grande,2025,6,10,2,Terça-feira,2025-06,Junho
+1174,2025-06-21,Rato Sem Fios,Acessórios,6,24.9,Não identificado,Viseu,Paulo Tavares,Sem observações,149.39999999999998,7.469999999999999,Baixo valor,Média,2025,6,21,2,Sábado,2025-06,Junho
+1006,2025-06-05,Smartphone X12,Telemóveis,3,699.0,Catarina Almeida,Coimbra,Carlos Mendes,Desconto aplicado,2097.0,104.85000000000001,Valor elevado,Média,2025,6,5,2,Quinta-feira,2025-06,Junho
+1127,2025-01-22,Hub USB-C 7-em-1,Acessórios,3,35.5,Rui Alves,Coimbra,Carlos Mendes,Envio expresso,106.5,5.325,Baixo valor,Média,2025,1,22,1,Quarta-feira,2025-01,Janeiro
+1118,2025-02-08,Portátil Pro 15,Informática,6,1150.0,Daniela Nunes,Braga,Rita Neves,Sem observações,6900.0,345.0,Valor muito elevado,Média,2025,2,8,1,Sábado,2025-02,Fevereiro
+1074,2025-04-17,Coluna Bluetooth,Áudio,8,55.0,Nuno Carvalho,Coimbra,Helena Rocha,Cliente habitual,440.0,22.0,Baixo valor,Grande,2025,4,17,2,Quinta-feira,2025-04,Abril
+1141,2025-04-09,Não identificado,Periféricos,8,129.9,André Lopes,Lisboa,Rita Neves,Fatura com NIF,1039.2,51.96000000000001,Valor elevado,Grande,2025,4,9,2,Quarta-feira,2025-04,Abril
+1099,2025-05-06,Tablet Air 10,Telemóveis,2,420.0,Mariana Gomes,Lisboa,Sérgio Monteiro,Fatura com NIF,840.0,42.0,Valor médio,Pequena,2025,5,6,2,Terça-feira,2025-05,Maio
+1173,2025-01-04,Tablet Air 10,Telemóveis,4,420.0,Tiago Rodrigues,Viseu,Carlos Mendes,Envio expresso,1680.0,84.0,Valor elevado,Média,2025,1,4,1,Sábado,2025-01,Janeiro
+1097,2025-02-02,Tablet Air 10,Telemóveis,2,420.0,Gonçalo Ribeiro,Aveiro,Sérgio Monteiro,Desconto aplicado,840.0,42.0,Valor médio,Pequena,2025,2,2,1,Domingo,2025-02,Fevereiro
+1170,2025-03-01,Disco Externo SSD 1TB,Armazenamento,1,95.0,Tiago Rodrigues,Não Identificada,Rita Neves,Sem observações,95.0,4.75,Baixo valor,Pequena,2025,3,1,1,Sábado,2025-03,Março
+1098,2025-06-07,Portátil Pro 15,Informática,5,1150.0,Catarina Almeida,Porto,Rita Neves,Cliente habitual,5750.0,287.5,Valor muito elevado,Média,2025,6,7,2,Sábado,2025-06,Junho
+1032,2025-03-26,Cadeira Ergonómica,Mobiliário,5,210.0,André Lopes,Viseu,Paulo Tavares,Entrega rápida,1050.0,52.5,Valor elevado,Média,2025,3,26,1,Quarta-feira,2025-03,Março
+1013,2025-01-18,Hub USB-C 7-em-1,Acessórios,8,35.5,Nuno Carvalho,Viseu,Helena Rocha,Embalagem oferta,284.0,14.200000000000001,Baixo valor,Grande,2025,1,18,1,Sábado,2025-01,Janeiro
+1036,2025-04-18,Smartphone X12,Telemóveis,3,699.0,Bruno Moreira,Não Identificada,Paulo Tavares,Desconto aplicado,2097.0,104.85000000000001,Valor elevado,Média,2025,4,18,2,Sexta-feira,2025-04,Abril
+1120,2025-03-26,Rato Sem Fios,Acessórios,5,24.9,Fábio Soares,Braga,Paulo Tavares,Embalagem oferta,124.5,6.2250000000000005,Baixo valor,Média,2025,3,26,1,Quarta-feira,2025-03,Março
+1043,2025-02-05,Teclado Mecânico,Acessórios,4,79.99,Maria Oliveira,Aveiro,Helena Rocha,Envio expresso,319.96,15.998,Baixo valor,Média,2025,2,5,1,Quarta-feira,2025-02,Fevereiro
+1190,2025-02-18,Portátil Pro 15,Informática,1,1150.0,Maria Oliveira,Coimbra,Paulo Tavares,Embalagem oferta,1150.0,57.5,Valor elevado,Pequena,2025,2,18,1,Terça-feira,2025-02,Fevereiro
+1091,2025-01-30,Não identificado,Não identificada,8,79.99,Pedro Costa,Braga,Sérgio Monteiro,Envio expresso,639.92,31.996,Valor médio,Grande,2025,1,30,1,Quinta-feira,2025-01,Janeiro
+1137,2025-04-09,Secretária Elevatória,Mobiliário,8,390.0,André Lopes,Faro,Carlos Mendes,Envio expresso,3120.0,156.0,Valor muito elevado,Grande,2025,4,9,2,Quarta-feira,2025-04,Abril
+1052,2025-01-11,Secretária Elevatória,Mobiliário,2,390.0,Filipa Pinto,Porto,Carlos Mendes,Envio expresso,780.0,39.0,Valor médio,Pequena,2025,1,11,1,Sábado,2025-01,Janeiro
+1128,2025-01-14,Auscultadores Noise Cancelling,Áudio,2,159.0,André Lopes,Aveiro,Paulo Tavares,Pagamento por MBWay,318.0,15.9,Baixo valor,Pequena,2025,1,14,1,Terça-feira,2025-01,Janeiro
+1163,2025-05-13,Monitor 27'' 4K,Informática,8,349.5,Filipa Pinto,Braga,Sérgio Monteiro,Fatura com NIF,2796.0,139.8,Valor muito elevado,Grande,2025,5,13,2,Terça-feira,2025-05,Maio
+1042,2025-06-13,Cadeira Ergonómica,Mobiliário,4,210.0,Inês Fernandes,Faro,Sérgio Monteiro,Cliente habitual,840.0,42.0,Valor médio,Média,2025,6,13,2,Sexta-feira,2025-06,Junho
+1119,2025-05-14,Impressora Multifunções,Periféricos,5,129.9,Carolina Marques,Não Identificada,Paulo Tavares,Cliente habitual,649.5,32.475,Valor médio,Média,2025,5,14,2,Quarta-feira,2025-05,Maio
+1114,2025-03-31,Secretária Elevatória,Mobiliário,3,390.0,Diogo Sousa,Faro,Carlos Mendes,Pagamento por MBWay,1170.0,58.5,Valor elevado,Média,2025,3,31,1,Segunda-feira,2025-03,Março
+1027,2025-05-06,Cadeira Ergonómica,Mobiliário,2,210.0,Sara Correia,Faro,Paulo Tavares,Pagamento por MBWay,420.0,21.0,Baixo valor,Pequena,2025,5,6,2,Terça-feira,2025-05,Maio
+1140,2025-06-21,Smartphone X12,Telemóveis,3,699.0,Ana Silva,Setúbal,Paulo Tavares,Fatura com NIF,2097.0,104.85000000000001,Valor elevado,Média,2025,6,21,2,Sábado,2025-06,Junho
+1101,2025-04-21,Webcam Full HD,Acessórios,8,45.0,Carolina Marques,Lisboa,Paulo Tavares,Pagamento por MBWay,360.0,18.0,Baixo valor,Grande,2025,4,21,2,Segunda-feira,2025-04,Abril
+1112,2025-01-30,Não identificado,Áudio,8,159.0,Daniela Nunes,Lisboa,Sérgio Monteiro,Envio expresso,1272.0,63.6,Valor elevado,Grande,2025,1,30,1,Quinta-feira,2025-01,Janeiro
+1003,2025-03-29,Cadeira Ergonómica,Mobiliário,6,210.0,Pedro Costa,Lisboa,Carlos Mendes,Sem observações,1260.0,63.0,Valor elevado,Média,2025,3,29,1,Sábado,2025-03,Março
+1078,2025-03-26,Coluna Bluetooth,Áudio,2,55.0,Filipa Pinto,Porto,Helena Rocha,Cliente habitual,110.0,5.5,Baixo valor,Pequena,2025,3,26,1,Quarta-feira,2025-03,Março
+1047,2025-01-13,Cadeira Ergonómica,Mobiliário,6,210.0,Mariana Gomes,Viseu,Carlos Mendes,Sem observações,1260.0,63.0,Valor elevado,Média,2025,1,13,1,Segunda-feira,2025-01,Janeiro
+1188,2025-02-17,Hub USB-C 7-em-1,Acessórios,4,35.5,Miguel Gonçalves,Braga,Sérgio Monteiro,Envio expresso,142.0,7.1000000000000005,Baixo valor,Média,2025,2,17,1,Segunda-feira,2025-02,Fevereiro
+1181,2025-05-01,Portátil Pro 15,Informática,3,1150.0,Patrícia Vieira,Viseu,Rita Neves,Envio expresso,3450.0,172.5,Valor muito elevado,Média,2025,5,1,2,Quinta-feira,2025-05,Maio
+1086,2025-06-12,Monitor 27'' 4K,Informática,3,349.5,Sara Correia,Não Identificada,Paulo Tavares,Pagamento por MBWay,1048.5,52.425000000000004,Valor elevado,Média,2025,6,12,2,Quinta-feira,2025-06,Junho
+1162,2025-03-22,Auscultadores Noise Cancelling,Áudio,7,159.0,Filipa Pinto,Setúbal,Carlos Mendes,Pagamento por MBWay,1113.0,55.650000000000006,Valor elevado,Grande,2025,3,22,1,Sábado,2025-03,Março
+1037,2025-04-21,Hub USB-C 7-em-1,Acessórios,8,35.5,Catarina Almeida,Coimbra,Helena Rocha,Cliente habitual,284.0,14.200000000000001,Baixo valor,Grande,2025,4,21,2,Segunda-feira,2025-04,Abril
+1176,2025-06-13,Cabo HDMI 2m,Acessórios,4,12.5,Diogo Sousa,Setúbal,Sérgio Monteiro,Sem observações,50.0,2.5,Baixo valor,Média,2025,6,13,2,Sexta-feira,2025-06,Junho
+1062,2025-02-08,Hub USB-C 7-em-1,Acessórios,4,35.5,Pedro Costa,Viseu,Helena Rocha,Sem observações,142.0,7.1000000000000005,Baixo valor,Média,2025,2,8,1,Sábado,2025-02,Fevereiro
+1023,2025-05-14,Secretária Elevatória,Mobiliário,6,390.0,Diogo Sousa,Braga,Paulo Tavares,Cliente habitual,2340.0,117.0,Valor elevado,Média,2025,5,14,2,Quarta-feira,2025-05,Maio
+1142,2025-06-16,Cadeira Ergonómica,Mobiliário,3,210.0,Gonçalo Ribeiro,Lisboa,Helena Rocha,Sem observações,630.0,31.5,Valor médio,Média,2025,6,16,2,Segunda-feira,2025-06,Junho
+1102,2025-06-25,Cabo HDMI 2m,Acessórios,2,12.5,Maria Oliveira,Aveiro,Sérgio Monteiro,Sem observações,25.0,1.25,Baixo valor,Pequena,2025,6,25,2,Quarta-feira,2025-06,Junho
+1034,2025-04-09,Cabo HDMI 2m,Acessórios,7,12.5,Ana Silva,Coimbra,Paulo Tavares,Sem observações,87.5,4.375,Baixo valor,Grande,2025,4,9,2,Quarta-feira,2025-04,Abril
+1012,2025-06-03,Secretária Elevatória,Mobiliário,6,390.0,Miguel Gonçalves,Coimbra,Carlos Mendes,Sem observações,2340.0,117.0,Valor elevado,Média,2025,6,3,2,Terça-feira,2025-06,Junho
+1160,2025-03-26,Smartphone X12,Telemóveis,5,699.0,Fábio Soares,Porto,Sérgio Monteiro,Sem observações,3495.0,174.75,Valor muito elevado,Média,2025,3,26,1,Quarta-feira,2025-03,Março
+1007,2025-01-09,Hub USB-C 7-em-1,Acessórios,4,35.5,Joana Teixeira,Aveiro,Rita Neves,Pagamento por MBWay,142.0,7.1000000000000005,Baixo valor,Média,2025,1,9,1,Quinta-feira,2025-01,Janeiro
+1028,2025-04-24,Disco Externo SSD 1TB,Armazenamento,2,95.0,Maria Oliveira,Braga,Sérgio Monteiro,Sem observações,190.0,9.5,Baixo valor,Pequena,2025,4,24,2,Quinta-feira,2025-04,Abril
+1121,2025-06-17,Tablet Air 10,Telemóveis,2,420.0,Miguel Gonçalves,Aveiro,Sérgio Monteiro,Cliente habitual,840.0,42.0,Valor médio,Pequena,2025,6,17,2,Terça-feira,2025-06,Junho
+1005,2025-03-16,Rato Sem Fios,Acessórios,7,24.9,Inês Fernandes,Aveiro,Paulo Tavares,Cliente habitual,174.29999999999998,8.715,Baixo valor,Grande,2025,3,16,1,Domingo,2025-03,Março
+1033,2025-01-30,Cabo HDMI 2m,Acessórios,5,12.5,João Santos,Viseu,Sérgio Monteiro,Cliente habitual,62.5,3.125,Baixo valor,Média,2025,1,30,1,Quinta-feira,2025-01,Janeiro
+1143,2025-03-15,Tablet Air 10,Telemóveis,2,420.0,Sofia Pereira,Setúbal,Paulo Tavares,Fatura com NIF,840.0,42.0,Valor médio,Pequena,2025,3,15,1,Sábado,2025-03,Março
+1146,2025-05-03,Disco Externo SSD 1TB,Armazenamento,2,95.0,Sofia Pereira,Lisboa,Helena Rocha,Sem observações,190.0,9.5,Baixo valor,Pequena,2025,5,3,2,Sábado,2025-05,Maio
+1110,2025-01-31,Portátil Pro 15,Informática,3,1150.0,Carolina Marques,Coimbra,Paulo Tavares,Cliente habitual,3450.0,172.5,Valor muito elevado,Média,2025,1,31,1,Sexta-feira,2025-01,Janeiro
+1145,2025-02-05,Monitor 27'' 4K,Não identificada,6,349.5,Catarina Almeida,Braga,Paulo Tavares,Envio expresso,2097.0,104.85000000000001,Valor elevado,Média,2025,2,5,1,Quarta-feira,2025-02,Fevereiro
+1011,2025-02-15,Disco Externo SSD 1TB,Armazenamento,5,95.0,Sara Correia,Coimbra,Sérgio Monteiro,Entrega rápida,475.0,23.75,Baixo valor,Média,2025,2,15,1,Sábado,2025-02,Fevereiro
+1063,2025-04-08,Webcam Full HD,Acessórios,7,45.0,Miguel Gonçalves,Porto,Helena Rocha,Desconto aplicado,315.0,15.75,Baixo valor,Grande,2025,4,8,2,Terça-feira,2025-04,Abril
+1113,2025-05-15,Rato Sem Fios,Acessórios,6,24.9,Diogo Sousa,Braga,Sérgio Monteiro,Desconto aplicado,149.39999999999998,7.469999999999999,Baixo valor,Média,2025,5,15,2,Quinta-feira,2025-05,Maio
+1147,2025-06-13,Impressora Multifunções,Periféricos,7,129.9,Filipa Pinto,Porto,Paulo Tavares,Pagamento por MBWay,909.3000000000001,45.465,Valor médio,Grande,2025,6,13,2,Sexta-feira,2025-06,Junho
+1167,2025-05-18,Cadeira Ergonómica,Mobiliário,3,210.0,Pedro Costa,Coimbra,Helena Rocha,Desconto aplicado,630.0,31.5,Valor médio,Média,2025,5,18,2,Domingo,2025-05,Maio
+1001,2025-06-13,Não identificado,Acessórios,4,24.9,Sofia Pereira,Não Identificada,Carlos Mendes,Desconto aplicado,99.6,4.98,Baixo valor,Média,2025,6,13,2,Sexta-feira,2025-06,Junho
+1154,2025-02-18,Hub USB-C 7-em-1,Acessórios,8,35.5,Gonçalo Ribeiro,Setúbal,Helena Rocha,Desconto aplicado,284.0,14.200000000000001,Baixo valor,Grande,2025,2,18,1,Terça-feira,2025-02,Fevereiro
+1071,2025-01-01,Smartphone X12,Telemóveis,1,699.0,Beatriz Martins,Setúbal,Helena Rocha,Embalagem oferta,699.0,34.95,Valor médio,Pequena,2025,1,1,1,Quarta-feira,2025-01,Janeiro
+1124,2025-02-12,Tablet Air 10,Telemóveis,4,420.0,Catarina Almeida,Setúbal,Rita Neves,Desconto aplicado,1680.0,84.0,Valor elevado,Média,2025,2,12,1,Quarta-feira,2025-02,Fevereiro
+1065,2025-03-15,Tablet Air 10,Telemóveis,2,420.0,Ricardo Mendes,Faro,Helena Rocha,Envio expresso,840.0,42.0,Valor médio,Pequena,2025,3,15,1,Sábado,2025-03,Março
+1045,2025-05-18,Tablet Air 10,Telemóveis,4,420.0,Gonçalo Ribeiro,Viseu,Rita Neves,Pagamento por MBWay,1680.0,84.0,Valor elevado,Média,2025,5,18,2,Domingo,2025-05,Maio
+1164,2025-06-23,Hub USB-C 7-em-1,Acessórios,5,35.5,Bruno Moreira,Coimbra,Paulo Tavares,Embalagem oferta,177.5,8.875,Baixo valor,Média,2025,6,23,2,Segunda-feira,2025-06,Junho
+1029,2025-02-07,Auscultadores Noise Cancelling,Áudio,1,159.0,André Lopes,Coimbra,Sérgio Monteiro,Envio expresso,159.0,7.95,Baixo valor,Pequena,2025,2,7,1,Sexta-feira,2025-02,Fevereiro
+1041,2025-06-02,Secretária Elevatória,Mobiliário,7,390.0,Nuno Carvalho,Braga,Paulo Tavares,Desconto aplicado,2730.0,136.5,Valor muito elevado,Grande,2025,6,2,2,Segunda-feira,2025-06,Junho
+1109,2025-01-12,Monitor 27'' 4K,Informática,1,349.5,Beatriz Martins,Coimbra,Paulo Tavares,Fatura com NIF,349.5,17.475,Baixo valor,Pequena,2025,1,12,1,Domingo,2025-01,Janeiro
+1156,2025-01-12,Não identificado,Áudio,6,159.0,Nuno Carvalho,Viseu,Paulo Tavares,Sem observações,954.0,47.7,Valor médio,Média,2025,1,12,1,Domingo,2025-01,Janeiro
+1157,2025-06-24,Impressora Multifunções,Periféricos,7,129.9,André Lopes,Aveiro,Helena Rocha,Desconto aplicado,909.3000000000001,45.465,Valor médio,Grande,2025,6,24,2,Terça-feira,2025-06,Junho
+1026,2025-03-09,Rato Sem Fios,Acessórios,3,24.9,Inês Fernandes,Coimbra,Paulo Tavares,Sem observações,74.69999999999999,3.7349999999999994,Baixo valor,Média,2025,3,9,1,Domingo,2025-03,Março
+1024,2025-01-03,Webcam Full HD,Acessórios,2,45.0,Maria Oliveira,Faro,Helena Rocha,Fatura com NIF,90.0,4.5,Baixo valor,Pequena,2025,1,3,1,Sexta-feira,2025-01,Janeiro
+1185,2025-01-12,Auscultadores Noise Cancelling,Áudio,1,159.0,Sofia Pereira,Faro,Sérgio Monteiro,Sem observações,159.0,7.95,Baixo valor,Pequena,2025,1,12,1,Domingo,2025-01,Janeiro
+1148,2025-02-11,Secretária Elevatória,Mobiliário,5,390.0,Maria Oliveira,Faro,Carlos Mendes,Sem observações,1950.0,97.5,Valor elevado,Média,2025,2,11,1,Terça-feira,2025-02,Fevereiro
+1082,2025-04-16,Impressora Multifunções,Periféricos,3,129.9,Maria Oliveira,Viseu,Sérgio Monteiro,Pagamento por MBWay,389.70000000000005,19.485000000000003,Baixo valor,Média,2025,4,16,2,Quarta-feira,2025-04,Abril
+1040,2025-04-19,Monitor 27'' 4K,Informática,8,349.5,João Santos,Lisboa,Sérgio Monteiro,Sem observações,2796.0,139.8,Valor muito elevado,Grande,2025,4,19,2,Sábado,2025-04,Abril
+1169,2025-06-17,Cabo HDMI 2m,Acessórios,4,12.5,Patrícia Vieira,Aveiro,Carlos Mendes,Sem observações,50.0,2.5,Baixo valor,Média,2025,6,17,2,Terça-feira,2025-06,Junho
+1048,2025-01-05,Tablet Air 10,Telemóveis,6,420.0,Diogo Sousa,Porto,Helena Rocha,Entrega rápida,2520.0,126.0,Valor muito elevado,Média,2025,1,5,1,Domingo,2025-01,Janeiro
+1095,2025-05-22,Monitor 27'' 4K,Informática,4,349.5,Mariana Gomes,Porto,Sérgio Monteiro,Embalagem oferta,1398.0,69.9,Valor elevado,Média,2025,5,22,2,Quinta-feira,2025-05,Maio
+1155,2025-05-30,Não identificado,Mobiliário,8,390.0,Miguel Gonçalves,Lisboa,Rita Neves,Fatura com NIF,3120.0,156.0,Valor muito elevado,Grande,2025,5,30,2,Sexta-feira,2025-05,Maio
+1044,2025-04-10,Cabo HDMI 2m,Acessórios,1,12.5,Patrícia Vieira,Setúbal,Rita Neves,Envio expresso,12.5,0.625,Baixo valor,Pequena,2025,4,10,2,Quinta-feira,2025-04,Abril
+1139,2025-03-31,Não identificado,Acessórios,6,45.0,Bruno Moreira,Faro,Carlos Mendes,Cliente habitual,270.0,13.5,Baixo valor,Média,2025,3,31,1,Segunda-feira,2025-03,Março
+1004,2025-05-18,Rato Sem Fios,Acessórios,5,24.9,Sara Correia,Aveiro,Carlos Mendes,Desconto aplicado,124.5,6.2250000000000005,Baixo valor,Média,2025,5,18,2,Domingo,2025-05,Maio
+1106,2025-05-25,Smartphone X12,Telemóveis,1,699.0,Maria Oliveira,Coimbra,Paulo Tavares,Embalagem oferta,699.0,34.95,Valor médio,Pequena,2025,5,25,2,Domingo,2025-05,Maio
+1054,2025-04-22,Coluna Bluetooth,Áudio,4,55.0,Maria Oliveira,Setúbal,Rita Neves,Fatura com NIF,220.0,11.0,Baixo valor,Média,2025,4,22,2,Terça-feira,2025-04,Abril
+1134,2025-03-27,Não identificado,Acessórios,3,79.99,Patrícia Vieira,Setúbal,Carlos Mendes,Sem observações,239.96999999999997,11.9985,Baixo valor,Média,2025,3,27,1,Quinta-feira,2025-03,Março
+1179,2025-05-06,Rato Sem Fios,Acessórios,1,24.9,Catarina Almeida,Não Identificada,Rita Neves,Embalagem oferta,24.9,1.245,Baixo valor,Pequena,2025,5,6,2,Terça-feira,2025-05,Maio
+1186,2025-06-22,Coluna Bluetooth,Áudio,3,55.0,Ricardo Mendes,Viseu,Sérgio Monteiro,Pagamento por MBWay,165.0,8.25,Baixo valor,Média,2025,6,22,2,Domingo,2025-06,Junho
+1050,2025-06-05,Tablet Air 10,Telemóveis,3,420.0,Miguel Gonçalves,Porto,Rita Neves,Envio expresso,1260.0,63.0,Valor elevado,Média,2025,6,5,2,Quinta-feira,2025-06,Junho
+1081,2025-06-12,Tablet Air 10,Telemóveis,5,420.0,Não identificado,Porto,Helena Rocha,Sem observações,2100.0,105.0,Valor elevado,Média,2025,6,12,2,Quinta-feira,2025-06,Junho
+1035,2025-03-22,Smartphone X12,Telemóveis,5,699.0,Filipa Pinto,Viseu,Helena Rocha,Desconto aplicado,3495.0,174.75,Valor muito elevado,Média,2025,3,22,1,Sábado,2025-03,Março
+1008,2025-03-09,Teclado Mecânico,Acessórios,5,79.99,Fábio Soares,Viseu,Carlos Mendes,Entrega rápida,399.95,19.997500000000002,Baixo valor,Média,2025,3,9,1,Domingo,2025-03,Março
+1111,2025-04-12,Coluna Bluetooth,Áudio,8,55.0,Maria Oliveira,Viseu,Rita Neves,Embalagem oferta,440.0,22.0,Baixo valor,Grande,2025,4,12,2,Sábado,2025-04,Abril
+1092,2025-05-31,Tablet Air 10,Telemóveis,2,420.0,Gonçalo Ribeiro,Faro,Rita Neves,Desconto aplicado,840.0,42.0,Valor médio,Pequena,2025,5,31,2,Sábado,2025-05,Maio
+1084,2025-06-26,Cadeira Ergonómica,Mobiliário,7,210.0,Gonçalo Ribeiro,Viseu,Paulo Tavares,Entrega rápida,1470.0,73.5,Valor elevado,Grande,2025,6,26,2,Quinta-feira,2025-06,Junho
+1177,2025-05-18,Hub USB-C 7-em-1,Acessórios,4,35.5,Ricardo Mendes,Lisboa,Paulo Tavares,Cliente habitual,142.0,7.1000000000000005,Baixo valor,Média,2025,5,18,2,Domingo,2025-05,Maio
+1182,2025-01-21,Smartphone X12,Telemóveis,3,699.0,Sara Correia,Lisboa,Helena Rocha,Desconto aplicado,2097.0,104.85000000000001,Valor elevado,Média,2025,1,21,1,Terça-feira,2025-01,Janeiro
+1090,2025-06-22,Monitor 27'' 4K,Informática,6,349.5,Bruno Moreira,Lisboa,Paulo Tavares,Envio expresso,2097.0,104.85000000000001,Valor elevado,Média,2025,6,22,2,Domingo,2025-06,Junho
+1009,2025-01-29,Teclado Mecânico,Acessórios,7,79.99,Não identificado,Viseu,Paulo Tavares,Sem observações,559.93,27.996499999999997,Valor médio,Grande,2025,1,29,1,Quarta-feira,2025-01,Janeiro
+1014,2025-04-13,Smartphone X12,Telemóveis,8,699.0,Pedro Costa,Lisboa,Sérgio Monteiro,Desconto aplicado,5592.0,279.6,Valor muito elevado,Grande,2025,4,13,2,Domingo,2025-04,Abril
+1060,2025-03-12,Portátil Pro 15,Informática,3,1150.0,Sara Correia,Setúbal,Rita Neves,Sem observações,3450.0,172.5,Valor muito elevado,Média,2025,3,12,1,Quarta-feira,2025-03,Março
+1172,2025-05-15,Webcam Full HD,Acessórios,8,45.0,Inês Fernandes,Lisboa,Paulo Tavares,Pagamento por MBWay,360.0,18.0,Baixo valor,Grande,2025,5,15,2,Quinta-feira,2025-05,Maio
+1132,2025-04-01,Monitor 27'' 4K,Informática,2,349.5,Filipa Pinto,Lisboa,Sérgio Monteiro,Sem observações,699.0,34.95,Valor médio,Pequena,2025,4,1,2,Terça-feira,2025-04,Abril
+1018,2025-05-18,Webcam Full HD,Acessórios,8,45.0,Diogo Sousa,Lisboa,Sérgio Monteiro,Entrega rápida,360.0,18.0,Baixo valor,Grande,2025,5,18,2,Domingo,2025-05,Maio
+1073,2025-04-15,Rato Sem Fios,Acessórios,2,24.9,Catarina Almeida,Braga,Sérgio Monteiro,Embalagem oferta,49.8,2.49,Baixo valor,Pequena,2025,4,15,2,Terça-feira,2025-04,Abril
+1135,2025-01-10,Cadeira Ergonómica,Mobiliário,1,210.0,Mariana Gomes,Viseu,Paulo Tavares,Entrega rápida,210.0,10.5,Baixo valor,Pequena,2025,1,10,1,Sexta-feira,2025-01,Janeiro
+1168,2025-01-14,Rato Sem Fios,Acessórios,2,24.9,Ricardo Mendes,Porto,Helena Rocha,Envio expresso,49.8,2.49,Baixo valor,Pequena,2025,1,14,1,Terça-feira,2025-01,Janeiro
+1184,2025-01-09,Hub USB-C 7-em-1,Acessórios,1,35.5,Diogo Sousa,Lisboa,Carlos Mendes,Desconto aplicado,35.5,1.7750000000000001,Baixo valor,Pequena,2025,1,9,1,Quinta-feira,2025-01,Janeiro
+1064,2025-03-09,Smartphone X12,Telemóveis,2,699.0,Não identificado,Setúbal,Carlos Mendes,Desconto aplicado,1398.0,69.9,Valor elevado,Pequena,2025,3,9,1,Domingo,2025-03,Março
+1055,2025-01-08,Webcam Full HD,Acessórios,4,45.0,André Lopes,Aveiro,Paulo Tavares,Sem observações,180.0,9.0,Baixo valor,Média,2025,1,8,1,Quarta-feira,2025-01,Janeiro
+1108,2025-06-05,Webcam Full HD,Acessórios,2,45.0,André Lopes,Faro,Sérgio Monteiro,Embalagem oferta,90.0,4.5,Baixo valor,Pequena,2025,6,5,2,Quinta-feira,2025-06,Junho
+1051,2025-02-20,Rato Sem Fios,Acessórios,4,24.9,Pedro Costa,Faro,Carlos Mendes,Sem observações,99.6,4.98,Baixo valor,Média,2025,2,20,1,Quinta-feira,2025-02,Fevereiro
+1059,2025-02-25,Tablet Air 10,Telemóveis,5,420.0,Pedro Costa,Faro,Sérgio Monteiro,Pagamento por MBWay,2100.0,105.0,Valor elevado,Média,2025,2,25,1,Terça-feira,2025-02,Fevereiro
+1049,2025-06-09,Teclado Mecânico,Acessórios,2,79.99,Joana Teixeira,Setúbal,Helena Rocha,Sem observações,159.98,7.999,Baixo valor,Pequena,2025,6,9,2,Segunda-feira,2025-06,Junho
+1089,2025-04-04,Rato Sem Fios,Não identificada,2,24.9,Catarina Almeida,Faro,Paulo Tavares,Cliente habitual,49.8,2.49,Baixo valor,Pequena,2025,4,4,2,Sexta-feira,2025-04,Abril
+1022,2025-06-02,Rato Sem Fios,Acessórios,2,24.9,Joana Teixeira,Porto,Sérgio Monteiro,Sem observações,49.8,2.49,Baixo valor,Pequena,2025,6,2,2,Segunda-feira,2025-06,Junho
+1058,2025-03-26,Secretária Elevatória,Mobiliário,5,390.0,Diogo Sousa,Coimbra,Helena Rocha,Desconto aplicado,1950.0,97.5,Valor elevado,Média,2025,3,26,1,Quarta-feira,2025-03,Março
+1161,2025-02-28,Não identificado,Telemóveis,7,420.0,Sofia Pereira,Coimbra,Carlos Mendes,Sem observações,2940.0,147.0,Valor muito elevado,Grande,2025,2,28,1,Sexta-feira,2025-02,Fevereiro
+1130,2025-02-25,Coluna Bluetooth,Áudio,7,55.0,Pedro Costa,Coimbra,Sérgio Monteiro,Sem observações,385.0,19.25,Baixo valor,Grande,2025,2,25,1,Terça-feira,2025-02,Fevereiro
+1038,2025-03-14,Disco Externo SSD 1TB,Armazenamento,2,95.0,Patrícia Vieira,Faro,Carlos Mendes,Desconto aplicado,190.0,9.5,Baixo valor,Pequena,2025,3,14,1,Sexta-feira,2025-03,Março
+1158,2025-06-04,Disco Externo SSD 1TB,Não identificada,1,95.0,Sofia Pereira,Setúbal,Sérgio Monteiro,Pagamento por MBWay,95.0,4.75,Baixo valor,Pequena,2025,6,4,2,Quarta-feira,2025-06,Junho
+1002,2025-03-01,Disco Externo SSD 1TB,Armazenamento,7,95.0,Diogo Sousa,Não Identificada,Helena Rocha,Envio expresso,665.0,33.25,Valor médio,Grande,2025,3,1,1,Sábado,2025-03,Março
+1053,2025-04-03,Smartphone X12,Telemóveis,3,699.0,Rui Alves,Faro,Rita Neves,Sem observações,2097.0,104.85000000000001,Valor elevado,Média,2025,4,3,2,Quinta-feira,2025-04,Abril
+1150,2025-01-12,Smartphone X12,Telemóveis,4,699.0,Patrícia Vieira,Porto,Paulo Tavares,Embalagem oferta,2796.0,139.8,Valor muito elevado,Média,2025,1,12,1,Domingo,2025-01,Janeiro
+1131,2025-01-17,Rato Sem Fios,Acessórios,1,24.9,Sara Correia,Coimbra,Carlos Mendes,Sem observações,24.9,1.245,Baixo valor,Pequena,2025,1,17,1,Sexta-feira,2025-01,Janeiro
+1152,2025-06-05,Teclado Mecânico,Acessórios,6,79.99,Carolina Marques,Aveiro,Helena Rocha,Sem observações,479.93999999999994,23.997,Baixo valor,Média,2025,6,5,2,Quinta-feira,2025-06,Junho
+1104,2025-02-24,Teclado Mecânico,Acessórios,2,79.99,André Lopes,Aveiro,Rita Neves,Sem observações,159.98,7.999,Baixo valor,Pequena,2025,2,24,1,Segunda-feira,2025-02,Fevereiro
+1100,2025-04-08,Impressora Multifunções,Periféricos,7,129.9,Pedro Costa,Lisboa,Sérgio Monteiro,Desconto aplicado,909.3000000000001,45.465,Valor médio,Grande,2025,4,8,2,Terça-feira,2025-04,Abril
+1117,2025-01-20,Smartphone X12,Telemóveis,7,699.0,Catarina Almeida,Porto,Rita Neves,Sem observações,4893.0,244.65,Valor muito elevado,Grande,2025,1,20,1,Segunda-feira,2025-01,Janeiro
+1088,2025-05-04,Hub USB-C 7-em-1,Acessórios,2,35.5,Catarina Almeida,Braga,Rita Neves,Sem observações,71.0,3.5500000000000003,Baixo valor,Pequena,2025,5,4,2,Domingo,2025-05,Maio
+1075,2025-03-12,Hub USB-C 7-em-1,Acessórios,5,35.5,Ana Silva,Faro,Rita Neves,Pagamento por MBWay,177.5,8.875,Baixo valor,Média,2025,3,12,1,Quarta-feira,2025-03,Março
+1122,2025-06-15,Smartphone X12,Telemóveis,6,699.0,Miguel Gonçalves,Coimbra,Helena Rocha,Pagamento por MBWay,4194.0,209.70000000000002,Valor muito elevado,Média,2025,6,15,2,Domingo,2025-06,Junho
+1021,2025-05-19,Portátil Pro 15,Não identificada,8,1150.0,Filipa Pinto,Braga,Helena Rocha,Cliente habitual,9200.0,460.0,Valor muito elevado,Grande,2025,5,19,2,Segunda-feira,2025-05,Maio
+1189,2025-04-17,Disco Externo SSD 1TB,Armazenamento,5,95.0,Beatriz Martins,Lisboa,Carlos Mendes,Sem observações,475.0,23.75,Baixo valor,Média,2025,4,17,2,Quinta-feira,2025-04,Abril
+1072,2025-05-21,Teclado Mecânico,Acessórios,8,79.99,Não identificado,Coimbra,Carlos Mendes,Sem observações,639.92,31.996,Valor médio,Grande,2025,5,21,2,Quarta-feira,2025-05,Maio
+1107,2025-03-25,Hub USB-C 7-em-1,Acessórios,1,35.5,Sofia Pereira,Porto,Rita Neves,Sem observações,35.5,1.7750000000000001,Baixo valor,Pequena,2025,3,25,1,Terça-feira,2025-03,Março
+1015,2025-01-02,Rato Sem Fios,Não identificada,2,24.9,João Santos,Lisboa,Rita Neves,Desconto aplicado,49.8,2.49,Baixo valor,Pequena,2025,1,2,1,Quinta-feira,2025-01,Janeiro
+1093,2025-04-03,Rato Sem Fios,Acessórios,6,24.9,João Santos,Coimbra,Rita Neves,Cliente habitual,149.39999999999998,7.469999999999999,Baixo valor,Média,2025,4,3,2,Quinta-feira,2025-04,Abril
+1180,2025-01-06,Auscultadores Noise Cancelling,Não identificada,4,159.0,Joana Teixeira,Viseu,Carlos Mendes,Cliente habitual,636.0,31.8,Valor médio,Média,2025,1,6,1,Segunda-feira,2025-01,Janeiro
+1103,2025-05-24,Secretária Elevatória,Mobiliário,7,390.0,Não identificado,Faro,Sérgio Monteiro,Sem observações,2730.0,136.5,Valor muito elevado,Grande,2025,5,24,2,Sábado,2025-05,Maio
